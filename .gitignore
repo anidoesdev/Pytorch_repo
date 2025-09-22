@@ -1,0 +1,4 @@
+dir_to_ignore/
+myvenv
+__pycache__
+
